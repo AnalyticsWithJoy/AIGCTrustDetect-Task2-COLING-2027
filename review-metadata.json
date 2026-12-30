@@ -1,0 +1,22 @@
+{
+  "prepared_at_utc": "2026-12-30T08:24:50.029312+00:00",
+  "candidate_final_submission": "task2_24dec17_13.zip",
+  "user_confirmed_actual_upload": false,
+  "prediction_sha256": "e868b3d9eb3657e4feda57bfd8f7537640f06e26980306fdf0702a683303b280",
+  "submission_zip_sha256": "a99e8d02d4bda996f24fa3dae49e51d2add4f01e0dd6ef312d5a6dd3c7752118",
+  "model_identifier": "openai.gpt-6.2-astra",
+  "reasoning_effort": "xhigh",
+  "prompt_sha256": "9a4fac13b755d80f6f81e599b766b4e4d13345361a8681d18692321929f4c85d",
+  "documented_organizer_deadline_utc": "2026-12-30T11:59:00+00:00",
+  "recorded_source_and_logs_unmodified": false,
+  "fresh_inference_performed_for_review": false,
+  "publication_status": "public_companion_requires_separate_provider_disclosure",
+  "warning": "Complete logs contain competition texts. This is an organizer review package, not a general-purpose public dataset.",
+  "relocated_offline_verification_passed": true,
+  "original_response_replay_byte_exact": true,
+  "raw_api_requests_and_responses_unmodified": true,
+  "source_code_portability_changes_documented": true,
+  "complete_organizer_materials": false,
+  "provider_disclosure": "Required by organizer rules; retained with original source/configuration in a separate organizer-review package.",
+  "public_repository": "https://github.com/AnalyticsWithJoy/AIGCTrustDetect-Task2-COLING-2027"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "baseline",
+    "selection_macro_f1": 0.9934894839907429,
+    "prompt_sha256": "a13b0149d83ce0afbcfd6658006db016f80e5157e263fae653fd2fd5d2c20839"
+  },
+  {
+    "name": "round1-candidate1",
+    "selection_macro_f1": 0.9895826975116482,
+    "prompt_sha256": "bbc44b49124fa13eab66c7986296ee6715c65b4ee233676691829de771e11102"
+  },
+  {
+    "name": "round1-candidate2",
+    "selection_macro_f1": 0.9921874470177342,
+    "prompt_sha256": "c8cce0e4c2558e03504df93194cd02d386d3b8f727b3525673588d61a1ebb8e6"
+  },
+  {
+    "name": "round1-candidate3",
+    "selection_macro_f1": 0.9908850303238901,
+    "prompt_sha256": "5d4da71dbb61388712f5e17f11fae1e2b98c26bd30705de222b81447d471c8bf"
+  },
+  {
+    "name": "round2-candidate1",
+    "selection_macro_f1": 0.99088527758704,
+    "prompt_sha256": "30dd5f628db339aae04c522fd7d55eff2f0c162bbe02bd5f5dcdb0edf0e8d498"
+  },
+  {
+    "name": "round2-candidate2",
+    "selection_macro_f1": 0.992187288066625,
+    "prompt_sha256": "f0f387f6dfac594738dcd5ec8a990f184a301b3a74d2fefe210ef2c15b4d3d46"
+  },
+  {
+    "name": "round2-candidate3",
+    "selection_macro_f1": 0.9960937433772504,
+    "prompt_sha256": "9a4fac13b755d80f6f81e599b766b4e4d13345361a8681d18692321929f4c85d"
+  }
+]

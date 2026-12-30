@@ -1,0 +1,111 @@
+{
+  "all-test/api.jsonl": {
+    "events": {
+      "request": 7035,
+      "response": 7031,
+      "error": 4
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:47:28.697900+00:00",
+    "last_event_utc": "2026-12-24T17:12:49.958095+00:00"
+  },
+  "evaluations/baseline-holdout/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:45:31.483877+00:00",
+    "last_event_utc": "2026-12-24T16:47:27.643509+00:00"
+  },
+  "evaluations/baseline-selection/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:26:16.463592+00:00",
+    "last_event_utc": "2026-12-24T16:28:13.286219+00:00"
+  },
+  "evaluations/frozen-holdout/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:43:03.236569+00:00",
+    "last_event_utc": "2026-12-24T16:45:31.139630+00:00"
+  },
+  "evaluations/round1-candidate1/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:29:27.837124+00:00",
+    "last_event_utc": "2026-12-24T16:31:28.307053+00:00"
+  },
+  "evaluations/round1-candidate2/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:31:29.027856+00:00",
+    "last_event_utc": "2026-12-24T16:33:30.502038+00:00"
+  },
+  "evaluations/round1-candidate3/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:33:30.567079+00:00",
+    "last_event_utc": "2026-12-24T16:35:37.953972+00:00"
+  },
+  "evaluations/round1-training-feedback/api.jsonl": {
+    "events": {
+      "request": 192,
+      "response": 192
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:28:13.346977+00:00",
+    "last_event_utc": "2026-12-24T16:29:04.280881+00:00"
+  },
+  "evaluations/round2-candidate1/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:36:50.592508+00:00",
+    "last_event_utc": "2026-12-24T16:38:57.815511+00:00"
+  },
+  "evaluations/round2-candidate2/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:38:57.879951+00:00",
+    "last_event_utc": "2026-12-24T16:41:02.068718+00:00"
+  },
+  "evaluations/round2-candidate3/api.jsonl": {
+    "events": {
+      "request": 768,
+      "response": 768
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:41:02.312394+00:00",
+    "last_event_utc": "2026-12-24T16:43:03.138300+00:00"
+  },
+  "evaluations/round2-training-feedback/api.jsonl": {
+    "events": {
+      "request": 192,
+      "response": 192
+    },
+    "returned_tool_call_records": 0,
+    "first_event_utc": "2026-12-24T16:35:38.026544+00:00",
+    "last_event_utc": "2026-12-24T16:36:19.947020+00:00"
+  }
+}

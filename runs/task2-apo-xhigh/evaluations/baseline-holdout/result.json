@@ -1,0 +1,50 @@
+{
+  "name": "baseline-holdout",
+  "completed": 768,
+  "macro_f1": 0.9882807532735729,
+  "classification_report": {
+    "0": {
+      "precision": 0.9947229551451188,
+      "recall": 0.9817708333333334,
+      "f1-score": 0.9882044560943644,
+      "support": 384.0
+    },
+    "1": {
+      "precision": 0.9820051413881749,
+      "recall": 0.9947916666666666,
+      "f1-score": 0.9883570504527813,
+      "support": 384.0
+    },
+    "accuracy": 0.98828125,
+    "macro avg": {
+      "precision": 0.9883640482666468,
+      "recall": 0.98828125,
+      "f1-score": 0.9882807532735729,
+      "support": 768.0
+    },
+    "weighted avg": {
+      "precision": 0.9883640482666468,
+      "recall": 0.98828125,
+      "f1-score": 0.9882807532735729,
+      "support": 768.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      377,
+      7
+    ],
+    [
+      2,
+      382
+    ]
+  ],
+  "prompt_sha256": "a13b0149d83ce0afbcfd6658006db016f80e5157e263fae653fd2fd5d2c20839",
+  "usage": {
+    "prompt_tokens": 427195,
+    "completion_tokens": 163261,
+    "total_tokens": 590456,
+    "reasoning_tokens": 155114
+  },
+  "official_test_score": null
+}

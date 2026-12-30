@@ -1,0 +1,16 @@
+[
+  {
+    "path": "data/task2/train.json",
+    "url": "https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/shared-tasks/2_train.json",
+    "bytes": 53889836,
+    "sha256": "260d503c5e1451f6964c25df2071ce88b66c76aa31de96c63c2bb44c3ba61840",
+    "verified_at_utc": "2026-12-24T06:08:14.698292+00:00"
+  },
+  {
+    "path": "data/task2/test.json",
+    "url": "https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/shared-tasks/2_test.json",
+    "bytes": 12417556,
+    "sha256": "45d9d3d405680b63881de039e69f568f1f0035aa04a0d2f85699f5fecb4c6d4e",
+    "verified_at_utc": "2026-12-24T06:08:14.711373+00:00"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "name": "round1-candidate2",
+  "completed": 768,
+  "macro_f1": 0.9921874470177342,
+  "classification_report": {
+    "0": {
+      "precision": 0.9947643979057592,
+      "recall": 0.9895833333333334,
+      "f1-score": 0.9921671018276762,
+      "support": 384.0
+    },
+    "1": {
+      "precision": 0.9896373056994818,
+      "recall": 0.9947916666666666,
+      "f1-score": 0.9922077922077922,
+      "support": 384.0
+    },
+    "accuracy": 0.9921875,
+    "macro avg": {
+      "precision": 0.9922008518026205,
+      "recall": 0.9921875,
+      "f1-score": 0.9921874470177342,
+      "support": 768.0
+    },
+    "weighted avg": {
+      "precision": 0.9922008518026205,
+      "recall": 0.9921875,
+      "f1-score": 0.9921874470177342,
+      "support": 768.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      380,
+      4
+    ],
+    [
+      2,
+      382
+    ]
+  ],
+  "prompt_sha256": "c8cce0e4c2558e03504df93194cd02d386d3b8f727b3525673588d61a1ebb8e6",
+  "usage": {
+    "prompt_tokens": 513305,
+    "completion_tokens": 161059,
+    "total_tokens": 674364,
+    "reasoning_tokens": 152937
+  },
+  "official_test_score": null
+}

@@ -1,0 +1,8 @@
+{
+  "task": 2,
+  "stage": "tune",
+  "C": 10.0,
+  "macro_f1": 0.9831879712269133,
+  "examples": 3840,
+  "iterations": 258
+}

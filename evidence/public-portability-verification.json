@@ -1,0 +1,26 @@
+{
+  "relocated_public_verification_passed": true,
+  "api_calls_made": 0,
+  "source_inputs_and_labels_verified": true,
+  "complete_organizer_materials": false,
+  "verification": {
+    "verified": true,
+    "unique_test_ids": 7031,
+    "unique_api_response_ids": 7031,
+    "request_events": 7035,
+    "failed_attempts": 4,
+    "all_labels_match_raw_api_outputs": true,
+    "all_classifier_and_optimizer_requests_xhigh": true,
+    "transport_retry_invocations": 1,
+    "retry_generation_parameters_unchanged": true,
+    "fallback_records": 0,
+    "training_groups_disjoint": true,
+    "prompt_frozen_before_test": true,
+    "training_only_evaluations_verified": 11,
+    "holdout_after_freeze": true,
+    "live_credential_required": false,
+    "provider_disclosure_verified": false,
+    "complete_organizer_materials": false,
+    "zip": "./submission/task2_24dec17_13.zip"
+  }
+}

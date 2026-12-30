@@ -1,0 +1,11 @@
+{
+  "error_type": "RuntimeError",
+  "last_stage": {
+    "state": "all_test_inference",
+    "prompt_sha256": "9a4fac13b755d80f6f81e599b766b4e4d13345361a8681d18692321929f4c85d",
+    "total": 7031
+  },
+  "resolved": true,
+  "resolution": "All four timed-out requests succeeded with the same generation settings and a 180-second HTTP timeout.",
+  "verification_report": "./runs/task2-apo-xhigh/verification.json"
+}

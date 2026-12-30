@@ -1,0 +1,8 @@
+{
+  "task": 2,
+  "stage": "outer",
+  "C": 10.0,
+  "macro_f1": 0.9744488657926675,
+  "examples": 4800,
+  "iterations": 244
+}

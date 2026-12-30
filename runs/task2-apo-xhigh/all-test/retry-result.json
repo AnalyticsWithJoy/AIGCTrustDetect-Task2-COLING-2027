@@ -1,0 +1,7 @@
+{
+  "successful_records": 7031,
+  "missing_before_retry": 4,
+  "failures": [],
+  "http_timeout_seconds": 180,
+  "generation_parameters_changed": false
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.secrets/
+data/task2/train.json
+data/task2/test.json
+data/gpu/
+audit-results/
+runs/fresh-*/
+models/task2-features/

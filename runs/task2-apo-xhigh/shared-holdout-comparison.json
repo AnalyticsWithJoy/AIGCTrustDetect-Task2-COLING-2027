@@ -1,0 +1,13 @@
+{
+  "same_training_sha256": "260d503c5e1451f6964c25df2071ce88b66c76aa31de96c63c2bb44c3ba61840",
+  "same_holdout_indices": true,
+  "holdout_examples": 768,
+  "methods": {
+    "svm": 0.9765523230568823,
+    "earlier_default_effort_apo": 0.9869783718895604,
+    "generic_xhigh": 0.9882807532735729,
+    "fresh_apo_xhigh": 0.9921874470177342
+  },
+  "official_test_score": null,
+  "limitation": "Shared training-derived holdout; point estimates, not official test performance."
+}

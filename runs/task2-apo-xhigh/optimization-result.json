@@ -1,0 +1,14 @@
+{
+  "model": "openai.gpt-6.2-astra",
+  "reasoning_effort": "xhigh",
+  "selected_prompt": "round2-candidate3",
+  "baseline_holdout_reuses_identical_prompt": false,
+  "selection_macro_f1": 0.9960937433772504,
+  "heldout_macro_f1": 0.9921874470177342,
+  "baseline_prompt_heldout_macro_f1": 0.9882807532735729,
+  "holdout_examples": 768,
+  "svm_macro_f1_same_sample": 0.9765523230568823,
+  "prompt_sha256": "9a4fac13b755d80f6f81e599b766b4e4d13345361a8681d18692321929f4c85d",
+  "prompt_changed_after_holdout": false,
+  "official_test_score": null
+}

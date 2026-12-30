@@ -1,0 +1,4 @@
+{
+  "original_sha256": "09fa040d698bcb2550289cebda9ae68b84537a073ac98f99a2906426f0127b43",
+  "note": "Original frozen configuration including provider endpoint is retained in the organizer-only package. This public copy does not independently verify the omitted provider fields."
+}

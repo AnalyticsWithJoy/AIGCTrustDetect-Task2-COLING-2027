@@ -1,0 +1,41 @@
+{
+  "state": "complete",
+  "model": "openai.gpt-6.2-astra",
+  "reasoning_effort": "xhigh",
+  "successful_api_records": 7031,
+  "prediction_count": 7031,
+  "classifier_fallback_records": 0,
+  "confidence_routing": false,
+  "prompt_sha256": "9a4fac13b755d80f6f81e599b766b4e4d13345361a8681d18692321929f4c85d",
+  "successful_response_usage": {
+    "prompt_tokens": 5143720,
+    "completion_tokens": 2140430,
+    "total_tokens": 7284150,
+    "reasoning_tokens": 2060861
+  },
+  "official_test_score": null,
+  "submission": {
+    "folder": "./submission/task2_24dec17_13",
+    "zip": "./submission/task2_24dec17_13.zip",
+    "records": 7031,
+    "timestamp_utc": "2026-12-24T17:13:17.087434+00:00"
+  },
+  "verification": {
+    "verified": true,
+    "unique_test_ids": 7031,
+    "unique_api_response_ids": 7031,
+    "request_events": 7035,
+    "failed_attempts": 4,
+    "all_labels_match_raw_api_outputs": true,
+    "all_classifier_and_optimizer_requests_xhigh": true,
+    "transport_retry_invocations": 1,
+    "retry_generation_parameters_unchanged": true,
+    "fallback_records": 0,
+    "training_groups_disjoint": true,
+    "prompt_frozen_before_test": true,
+    "training_only_evaluations_verified": 11,
+    "holdout_after_freeze": true,
+    "credential_scan_passed": true,
+    "zip": "./submission/task2_24dec17_13.zip"
+  }
+}
