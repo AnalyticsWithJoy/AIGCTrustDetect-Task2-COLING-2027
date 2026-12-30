@@ -2,7 +2,7 @@
   "relocated_public_verification_passed": true,
   "api_calls_made": 0,
   "source_inputs_and_labels_verified": true,
-  "complete_organizer_materials": false,
+  "complete_organizer_materials": true,
   "verification": {
     "verified": true,
     "unique_test_ids": 7031,
@@ -19,8 +19,8 @@
     "training_only_evaluations_verified": 11,
     "holdout_after_freeze": true,
     "live_credential_required": false,
-    "provider_disclosure_verified": false,
-    "complete_organizer_materials": false,
+    "provider_disclosure_verified": true,
+    "complete_organizer_materials": true,
     "zip": "./submission/task2_24dec17_13.zip"
   }
 }

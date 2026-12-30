@@ -20,13 +20,12 @@ proprietary: the use of a configurable API does not imply open model weights.
 
 ## Organizer review status
 
-This is a **public companion**, not a substitute for the required provider
-disclosure. The organizers explicitly require provider/model details and complete
-evaluation evidence. Original provider identity, endpoint-specific configurations,
-unaltered source snapshots and console logs are included in the encrypted
-`organizer-audit.zip.gpg` archive. Follow [organizer access instructions](ORGANIZER_ACCESS.md).
-The participant must send its passphrase privately; organizer access is pending
-until that happens.
+All four requested material categories are publicly accessible: reproducible
+code, technical documentation, execution/selection records, and complete API logs.
+The [original audit ZIP](organizer-audit.zip) also contains the unchanged source
+snapshots, original provider details and endpoint-specific records. It opens
+normally without a password. See [organizer access instructions](ORGANIZER_ACCESS.md)
+and [provider disclosure](evidence/provider-disclosure.json).
 
 All API request/response logs included here are byte-identical to the preserved
 originals, including failed attempts and retries. They contain competition
@@ -45,7 +44,7 @@ response has been rewritten to imply a different provider.
 - `reports/`: statistical-classifier training/selection results.
 - `evidence/`: official data hashes, grouped splits, API event counts and publication provenance.
 - `package-manifest.json`: integrity hashes for the public files.
-- `organizer-audit.zip.gpg`: complete original audit, protected by a privately shared passphrase.
+- [`organizer-audit.zip`](organizer-audit.zip): complete original audit, directly accessible.
 
 ## Replay recorded results without credentials
 
@@ -70,11 +69,9 @@ python3 -m venv .venv
 
 The verifier checks the official data hashes, source-group separation, every
 training/test request, optimizer feedback membership, selection scores, freeze
-time, returned labels, retries and prediction ZIP. It separately reports that
-the omitted provider disclosure cannot be verified from this public copy.
-The original complete verifier and original endpoint-bearing records are retained
-for organizers. Historical frozen-record hashes are cross-referenced, not falsely
-recomputed from redacted copies.
+time, returned labels, retries and prediction ZIP. It also verifies the public provider disclosure against the original archived
+metadata and checks the original frozen configuration hash. The complete original
+verifier and endpoint-bearing records are available in `organizer-audit.zip`.
 
 ## Optional fresh inference
 

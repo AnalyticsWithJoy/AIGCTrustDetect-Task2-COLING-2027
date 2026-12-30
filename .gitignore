@@ -9,5 +9,4 @@ data/gpu/
 audit-results/
 runs/fresh-*/
 models/task2-features/
-organizer-audit.zip
 organizer-review/

@@ -32,6 +32,18 @@ def verify(run):
     winner = next(row for row in history if row['selection_macro_f1'] == best_score)
     assert frozen['name'] == winner['name']
     assert frozen['selection_macro_f1'] == best_score
+    disclosure = json.loads((ROOT / 'evidence/provider-disclosure.json').read_text())
+    assert sha(ROOT / 'organizer-audit.zip') == disclosure['source_archive_sha256']
+    with zipfile.ZipFile(ROOT / 'organizer-audit.zip') as archive:
+        original_record = json.loads(archive.read('review-metadata.json'))
+        original_frozen_bytes = archive.read(disclosure['original_frozen_config'])
+        original_frozen = json.loads(original_frozen_bytes)
+    assert fingerprint(original_frozen_bytes.decode()) == json.loads((ROOT / 'evidence/original-frozen-record.json').read_text())['original_sha256']
+    for key in ('api_provider', 'api_base_url', 'model_identifier', 'reasoning_effort', 'prompt_sha256'):
+        assert disclosure[key] == original_record[key]
+    for key in ('model', 'prompt', 'prompt_sha256', 'reasoning_effort', 'training_sha256', 'frozen_at_utc'):
+        assert original_frozen[key] == frozen[key]
+    assert disclosure['api_base_url'] == original_frozen['base_url']
     assert frozen['prompt_sha256'] == winner['prompt_sha256']
     if optimization['baseline_holdout_reuses_identical_prompt']:
         assert frozen['prompt'] == PROMPT
@@ -141,7 +153,7 @@ def verify(run):
     transport_retries = list(jsonl(transport_path)) if transport_path.exists() else []
     for invocation in transport_retries:
         assert invocation['reasoning_effort'] == EFFORT
-        assert invocation['frozen_sha256'] == json.loads((ROOT / 'evidence/private-frozen-record.json').read_text())['original_sha256']
+        assert invocation['frozen_sha256'] == json.loads((ROOT / 'evidence/original-frozen-record.json').read_text())['original_sha256']
         assert invocation['model_generation_parameters_changed'] is False
         assert invocation['http_timeout_seconds'] == 180 and invocation['sdk_max_retries'] == 0
         assert set(invocation['record_ids']).issubset(set(expected))
@@ -164,8 +176,8 @@ def verify(run):
         'retry_generation_parameters_unchanged': True,
         'fallback_records': 0, 'training_groups_disjoint': True, 'prompt_frozen_before_test': True,
         'training_only_evaluations_verified': checked_evaluations, 'holdout_after_freeze': True,
-        'live_credential_required': False, 'provider_disclosure_verified': False,
-        'complete_organizer_materials': False, 'zip': result['submission']['zip']}
+        'live_credential_required': False, 'provider_disclosure_verified': True,
+        'complete_organizer_materials': True, 'zip': result['submission']['zip']}
     (ROOT / 'audit-results').mkdir(exist_ok=True)
     atomic_json(ROOT / 'audit-results/verification.json', verification)
     print(json.dumps(verification, indent=2))
