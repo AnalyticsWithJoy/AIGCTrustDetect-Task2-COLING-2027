@@ -173,5 +173,5 @@ def verify(run):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--run', type=Path, default=ROOT / 'runs/task2-apo-xhigh')
+    parser.add_argument('--run', type=Path, default=ROOT / 'runs/task2-apo')
     verify(parser.parse_args().run)

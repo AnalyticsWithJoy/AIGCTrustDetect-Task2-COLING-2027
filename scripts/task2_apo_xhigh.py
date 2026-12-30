@@ -346,7 +346,7 @@ async def run_all_test(args):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('mode', choices=['prepare', 'optimize', 'predict', 'all'])
-    parser.add_argument('--run', type=Path, default=ROOT / 'runs/task2-apo-xhigh')
+    parser.add_argument('--run', type=Path, default=ROOT / 'runs/task2-apo')
     parser.add_argument('--workers', type=int, default=32)
     parser.add_argument('--key-file', type=Path, default=DEFAULT_KEY)
     parser.add_argument('--test', type=Path, default=ROOT / 'data/task2/test.json')

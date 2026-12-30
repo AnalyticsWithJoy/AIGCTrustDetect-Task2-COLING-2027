@@ -7,5 +7,5 @@
   },
   "resolved": true,
   "resolution": "All four timed-out requests succeeded with the same generation settings and a 180-second HTTP timeout.",
-  "verification_report": "./runs/task2-apo-xhigh/verification.json"
+  "verification_report": "./runs/task2-apo/verification.json"
 }

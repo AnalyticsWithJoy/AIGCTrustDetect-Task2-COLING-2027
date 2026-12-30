@@ -2,7 +2,7 @@
 import hashlib, json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
-run = ROOT / 'runs/task2-apo-xhigh'
+run = ROOT / 'runs/task2-apo'
 frozen = json.loads((run / 'frozen.json').read_text())
 predictions = json.loads((ROOT / 'prediction.json').read_text())
 expected_ids = {r['id'] for r in predictions}

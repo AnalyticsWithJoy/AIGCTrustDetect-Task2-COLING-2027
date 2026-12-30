@@ -14,8 +14,8 @@ assert 1 <= args.workers <= 32
 async def main():
     if not BASE_URL:
         raise ValueError('Set LLM_API_BASE_URL to an endpoint serving the recorded model')
-    frozen = json.loads((ROOT / 'runs/task2-apo-xhigh/frozen.json').read_text())
-    config = json.loads((ROOT / 'runs/task2-apo-xhigh/all-test/run.json').read_text())
+    frozen = json.loads((ROOT / 'runs/task2-apo/frozen.json').read_text())
+    config = json.loads((ROOT / 'runs/task2-apo/all-test/run.json').read_text())
     test = ROOT / 'data/task2/test.json'
     assert sha(test) == config['test_sha256']
     records = json.loads(test.read_text())

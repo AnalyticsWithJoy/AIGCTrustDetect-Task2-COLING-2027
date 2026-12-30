@@ -41,7 +41,7 @@ response has been rewritten to imply a different provider.
 - `prediction.json` and `submission/`: exact locally selected results.
 - `technical_report.pdf` and `.md`: method and reproduction overview.
 - `scripts/`: portable source with recorded model/settings preserved.
-- `runs/`: prompt search, frozen prompt, evaluation results, full API logs and retries.
+- [`runs/task2-apo/`](runs/task2-apo/): prompt search, frozen prompt, evaluation results, full API logs and retries.
 - `reports/`: statistical-classifier training/selection results.
 - `evidence/`: official data hashes, grouped splits, API event counts and publication provenance.
 - `package-manifest.json`: integrity hashes for the public files.
