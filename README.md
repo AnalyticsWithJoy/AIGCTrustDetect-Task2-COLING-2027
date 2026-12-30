@@ -23,8 +23,10 @@ proprietary: the use of a configurable API does not imply open model weights.
 This is a **public companion**, not a substitute for the required provider
 disclosure. The organizers explicitly require provider/model details and complete
 evaluation evidence. Original provider identity, endpoint-specific configurations,
-unaltered source snapshots and console logs remain in a separately preserved
-organizer-review package and must also be shared with the organizers.
+unaltered source snapshots and console logs are included in the encrypted
+`organizer-audit.zip.gpg` archive. Follow [organizer access instructions](ORGANIZER_ACCESS.md).
+The participant must send its passphrase privately; organizer access is pending
+until that happens.
 
 All API request/response logs included here are byte-identical to the preserved
 originals, including failed attempts and retries. They contain competition
@@ -43,6 +45,7 @@ response has been rewritten to imply a different provider.
 - `reports/`: statistical-classifier training/selection results.
 - `evidence/`: official data hashes, grouped splits, API event counts and publication provenance.
 - `package-manifest.json`: integrity hashes for the public files.
+- `organizer-audit.zip.gpg`: complete original audit, protected by a privately shared passphrase.
 
 ## Replay recorded results without credentials
 

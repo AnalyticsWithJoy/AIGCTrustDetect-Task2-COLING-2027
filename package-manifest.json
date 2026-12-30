@@ -1,11 +1,11 @@
 {
   ".gitignore": {
-    "sha256": "0546d0a4fbefe69064a69434c42e731663b644992997bfd5a42c4f8ec6ddb6b3",
-    "bytes": 146
+    "sha256": "2ef30c5d51659fa092cdf93d4204d7df32ad6d22949f19e9b57fa16af2d425b3",
+    "bytes": 184
   },
   "README.md": {
-    "sha256": "e0264c9deefa27745433eb01e74d93938e5a2c0f5a4ff61f432b974fe6b1174f",
-    "bytes": 5484
+    "sha256": "9fed44ea4e8d498802ed6d8daae878608c8c554bd9a9d96a672f6945b54a60b1",
+    "bytes": 5705
   },
   "download_data.py": {
     "sha256": "c3ef52f14cc5cb495271326d52d1a4eea8ed5060e57897156eb0628413cd599b",
@@ -76,8 +76,8 @@
     "bytes": 101
   },
   "review-metadata.json": {
-    "sha256": "34babb0e1994d7c400fb7088ce061e7347109c6495f79fd2d389ebf8454e9301",
-    "bytes": 1366
+    "sha256": "a523d3d9d77755c34b14a7109c889108960627a5e460d57f99166e1f61083cc2",
+    "bytes": 1720
   },
   "runs/task2-apo-xhigh/all-test/api.jsonl": {
     "sha256": "75633b6394514671e39472a0c793b5fc5c8c463d975ea944ae3f5fc1c68e00b3",
@@ -408,12 +408,12 @@
     "bytes": 22216
   },
   "technical_report.md": {
-    "sha256": "0b875e527ea370f737bd430890840533f9e2b846b8e3188cca40baa81e3199f7",
-    "bytes": 5617
+    "sha256": "3c8adf5b3e52256374c533c05f2cfe1c8a8b508e1882de465cfc5c23c084384c",
+    "bytes": 5757
   },
   "technical_report.pdf": {
-    "sha256": "7d25da35b161c3be9f374b0c98321496f311dd1fa31d5569dd70e92cb8872e6c",
-    "bytes": 5876
+    "sha256": "04000c8d9624903a9f8852025f53404cfaed2bb375fdb3dde34c3f94cf2a79e8",
+    "bytes": 5994
   },
   "verify_package.py": {
     "sha256": "f95f20ec7a0ae54ce248d9bb77db07ee59194cbceef6b8984a211162654a8433",
@@ -422,5 +422,13 @@
   "evidence/public-portability-verification.json": {
     "sha256": "8daddbb39d409141b92fb495ab488936d87b9784c16f3688fa482b37bf3b8e82",
     "bytes": 875
+  },
+  "ORGANIZER_ACCESS.md": {
+    "sha256": "0f560f6d69454cc277a5c73e3a060d011203378a37549cdcdbdb8decd4c005aa",
+    "bytes": 1740
+  },
+  "organizer-audit.zip.gpg": {
+    "sha256": "19191d997f4676a741160d2da7176823138ca234e31e602106855c11aba47fa3",
+    "bytes": 17008385
   }
 }
